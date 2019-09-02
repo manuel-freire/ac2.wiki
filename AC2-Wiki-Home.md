@@ -44,7 +44,7 @@ Once the LHS contains the submissions and sources that you want to compare, clic
 *Fig 2.: choosing analysis. The default is a good start*
 
 [[/img/histogram.png]]
-*Fig 2.: graph + distance histogram view. Move the slider at the bottom to choose a similarity threshold for the graph*
+*Fig 3.: graph + distance histogram view. Move the slider at the bottom to choose a similarity threshold for the graph*
 
 [[/img/side-by-side.png]]
-*Fig 2.: comparing submissions side-by-side. Highlighting large similar runs is a good idea to quickly locate similarities.*
+*Fig 4.: comparing submissions side-by-side. Highlighting large similar runs is a good idea to quickly locate similarities.*
